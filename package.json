@@ -1,0 +1,1 @@
+{"name":"extension-of-you-lyric-mv","version":"7.0.0","private":true,"scripts":{"preview":"python -m http.server 8080 --bind 127.0.0.1","export":"python tools/export.py","test":"node --check src/player.js && python tools/check.py"}}

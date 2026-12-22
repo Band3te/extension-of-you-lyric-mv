@@ -1,0 +1,65 @@
+<!doctype html><meta charset=utf-8><title>Extension of You · Heart</title><style>body{margin:0;background:black}canvas{width:100%;display:block}</style><canvas width=3840 height=2160></canvas><script>
+const el=document.querySelector('canvas'),c=el.getContext('2d'),B='#140e0b',W='#f6e8cf',R='#cc202b',pi=Math.PI,{sin,cos}=Math
+function group(x,y,r,s,f){c.save();c.translate(x,y);c.rotate(r);c.scale(s,s);f();c.restore()}
+function path(d,col,w){let p=new Path2D(d);if(w){c.strokeStyle=col;c.lineWidth=w;c.stroke(p)}else{c.fillStyle=col;c.fill(p)}}
+function circle(x,y,r,col,w){c.beginPath();c.arc(x,y,r,0,7);if(w){c.strokeStyle=col;c.lineWidth=w;c.stroke()}else{c.fillStyle=col;c.fill()}}
+function box(x,y,w,h,k){c.fillStyle=k;c.fillRect(x,y,w,h)}
+function ease(v){v=Math.min(1,Math.max(0,v));return v*v*(3-2*v)}
+function both(f){for(let d of [-1,1]){c.save();c.scale(d,1);f(d);c.restore()}}
+function dial(r,t,k,n=120){group(0,0,t,1,()=>{circle(0,0,r,k,1.6);for(let i=0;i<n;i++){c.rotate(2*pi/n);box(r+4,-1,i%5?6:18,i%5?1:3,k)}})}
+function lyric(txt,y,size,col,font='Georgia'){c.font=size+'px '+font;c.textAlign='center';c.fillStyle=col;c.fillText(txt,0,y)}
+function heart(x,y,s,a){group(x,y,0,s,()=>{
+path('M0 93 C-23 60 -114 10 -91 -52 Q-59 -114 0 -59 Q63 -114 91 -52 C114 10 23 60 0 93',R)
+dial(44,a,W,36);circle(0,0,29,W,3)
+group(0,0,-a,1,()=>{circle(-9,-4,10,W);circle(9,-4,10,W);circle(-9,-4,4,R);circle(9,-4,4,R);box(-3,1,6,22,W)})
+})}
+let grain=document.createElement('canvas');grain.width=grain.height=320;let g=grain.getContext('2d'),data=g.createImageData(320,320)
+for(let i=0;i<data.data.length;i+=4){let v=sin(i*i+9)*127+128;data.data.set([v,v,v,17],i)}g.putImageData(data,0,0);let paper=c.createPattern(grain,'repeat')
+
+c.scale(2,2);let im=new Image()
+function frame(t){
+let h=t-5.27,u=ease((t-4.71)/.71)
+box(0,0,1920,1080,B)
+if(t<5.43){
+group(960,540-56*u,0,1+1.5*u,()=>c.drawImage(im,-960,-540,1920,1080))
+}
+group(960,540,0,1,()=>{
+if(u>0){
+circle(0,55-57*u,26+1260*u**4,R)
+circle(0,55-57*u,1215*u**5,B)
+}
+if(t>4.73){
+let v=ease((t-4.73)/.79),p=0,b=0
+for(let beat of [5.44,6.52,7.36,8.38,9.28,10.32]){
+let d=t-beat
+p+=Math.exp(-((d/.074)**2))+.46*Math.exp(-(((d-.21)/.064)**2))-.27*Math.exp(-(((d-.112)/.05)**2))
+if(d>=0&&d<1.12){b=d;c.globalAlpha=.75*(1-d/1.12)**2;circle(0,-54,220+390*d,R,5);c.globalAlpha=1}
+}
+group(0,55-109*v,0,v+.001,()=>{
+c.globalAlpha=v*.64;dial(342+h*4,h*.18,W);dial(380+h*4,-h*.11,W,60);c.globalAlpha=1
+both(d=>{
+let line='M0 0'
+for(let x=0;x<=1000;x+=4){
+let y=29*sin(x*.009-t*2+d)*sin(x*.00314)
+for(let beat of [5.44,6.52,7.36,8.38,9.28,10.32]){
+let r=(x-185-(t-beat)*850)/32
+y+=(-120*Math.exp(-r*r)+68*Math.exp(-((r-1.4)**2))+22*Math.exp(-((r+1.6)**2)))
+}
+line+=' L'+x+' '+y}
+path(line,R,6)})
+heart(0,0,(.34+2.05*v)*(1+.145*p),h*.35)
+})
+}
+})
+c.globalAlpha=u;c.fillStyle=paper;c.fillRect(0,0,1920,1080);c.globalAlpha=1}
+
+im.src='../assets/character/arms.jpg'
+im.onload=()=>{
+  const start=performance.now()
+  function draw(now){
+    frame(4.65+((now-start)/1000)%6.12)
+    requestAnimationFrame(draw)
+  }
+  requestAnimationFrame(draw)
+}
+</script>

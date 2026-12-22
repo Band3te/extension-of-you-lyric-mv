@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Extension of You · Mili</title>
+<style>
+body{margin:0 auto;padding:3vw;max-width:1060px;background:#160f0d;color:#f4e2ca;font:16px/1.6 Georgia,serif}
+h1{letter-spacing:.12em;margin:0;font-weight:400;font-size:clamp(21px,4vw,44px)}
+small,a{color:#e5ac90}header,nav,section{display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
+figure{margin:1em 0;position:relative;background:black}video{display:block;width:100%}
+output{position:absolute;bottom:9%;width:100%;font-size:clamp(14px,2vw,26px);text-shadow:1px 1px 3px black;pointer-events:none;text-align:center}
+button,label{background:#2b201b;padding:6px 10px;border:1px solid #674938;color:inherit;font:inherit;cursor:pointer}
+button:hover,label:hover{border-color:#e83942}nav{margin-top:1em;justify-content:flex-start}
+</style>
+<header><h1>EXTENSION OF YOU</h1><small>MILI　/　FAN MV　·　07</small></header>
+<small>高对比画面与快速切换 · High contrast &amp; fast cuts · 02:29–02:59</small>
+<figure><video id="film" controls playsinline preload="metadata" poster="docs/images/cover.jpg" src="assets/visual.mp4"></video><output id="line"></output></figure>
+<section><label>＋ 音频 / Audio <input hidden type="file" id="track" accept="audio/*"></label>
+<label>＋ 歌词 / LRC <input hidden type="file" id="words" accept=".lrc"></label>
+<a href="src/heartbeat.html">心跳动画 / Heartbeat ↗</a></section>
+<nav id="nav"></nav><p id="status">静音画面 · 选择本地文件即可配乐，文件仅在本机读取。</p>
+<script src="src/player.js"></script></html>

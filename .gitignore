@@ -1,0 +1,12 @@
+音频与歌词/*
+!音频与歌词/README.md
+export/*
+!export/README.md
+node_modules/
+__pycache__/
+.DS_Store
+*.wav
+*.lrc
+*.ass
+*.srt
+.env*
