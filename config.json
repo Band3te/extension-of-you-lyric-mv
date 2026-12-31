@@ -1,1 +1,16 @@
-{"title":"Extension of You","artist":"Mili","duration":300,"musicEnd":291.82,"previewFPS":30,"masterFPS":60,"flashRange":[149,179],"picture":"assets/visual.mp4"}
+{
+  "title": "Extension of You",
+  "artist": "Mili",
+  "duration": 300,
+  "musicEnd": 291.82,
+  "previewFPS": 30,
+  "masterFPS": 60,
+  "flashRange": [
+    149,
+    179
+  ],
+  "picture": "assets/visual.mp4",
+  "version": "7.8",
+  "watch": "https://www.bilibili.com/video/BV1yr2sz5Ebv/",
+  "pictureSHA256": "3ee337d797a84ba40dc23d41d96189d40467279079ff934254394a5e23de0122"
+}

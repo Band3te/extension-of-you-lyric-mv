@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Georgia,62,&H00E9F7FF,&H0,&H00111A26,&H80000000,0,0,0,0,100,100,0,0,1,2.1,0.6,2,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.35,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,162)\fnGeorgia\fs49\c&H171C27&}Extension of You
+Dialogue: 0,0:00:17.80,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,270)\fnSimSun\fs34\c&H2836AA&}原　曲
+Dialogue: 0,0:00:17.80,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(258,268)\fnMicrosoft YaHei\fs37\c&H171C27&}Mili
+Dialogue: 0,0:00:18.16,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,335)\fnSimSun\fs34\c&H2836AA&}导演剪辑
+Dialogue: 0,0:00:18.16,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(258,333)\fnMicrosoft YaHei\fs37\c&H171C27&}ChatGPT
+Dialogue: 0,0:00:18.52,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,400)\fnSimSun\fs34\c&H2836AA&}人物动画
+Dialogue: 0,0:00:18.52,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(258,398)\fnMicrosoft YaHei\fs37\c&H171C27&}Seedance
+Dialogue: 0,0:00:18.88,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,465)\fnSimSun\fs34\c&H2836AA&}动画协作
+Dialogue: 0,0:00:18.88,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(258,463)\fnMicrosoft YaHei\fs37\c&H171C27&}Kling AI
+Dialogue: 0,0:00:19.24,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(86,530)\fnSimSun\fs34\c&H2836AA&}前期整理
+Dialogue: 0,0:00:19.24,0:00:24.97,S,,0,0,0,,{\an7\bord0\shad0\fad(950,1650)\pos(258,528)\fnMicrosoft YaHei\fs37\c&H171C27&}DeepSeek

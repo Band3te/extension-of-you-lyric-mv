@@ -1,0 +1,16 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 3840
+PlayResY: 2160
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: EN,Georgia,40,&H00212A83,&H00212A83,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,0,0,7,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:17.80,0:00:24.97,EN,,0,0,0,,{\an7\pos(175,605)\fnGeorgia\fs42\fscx91\bord0\shad0\1c&H242F90&\fad(950,1650)}Original Song
+Dialogue: 0,0:00:18.16,0:00:24.97,EN,,0,0,0,,{\an7\pos(175,735)\fnGeorgia\fs42\fscx91\bord0\shad0\1c&H242F90&\fad(950,1650)}Direction & Editing
+Dialogue: 0,0:00:18.52,0:00:24.97,EN,,0,0,0,,{\an7\pos(175,865)\fnGeorgia\fs42\fscx91\bord0\shad0\1c&H242F90&\fad(950,1650)}Character Animation
+Dialogue: 0,0:00:18.88,0:00:24.97,EN,,0,0,0,,{\an7\pos(175,995)\fnGeorgia\fs42\fscx91\bord0\shad0\1c&H242F90&\fad(950,1650)}Animation Support
+Dialogue: 0,0:00:19.24,0:00:24.97,EN,,0,0,0,,{\an7\pos(175,1125)\fnGeorgia\fs42\fscx91\bord0\shad0\1c&H242F90&\fad(950,1650)}Pre-Production

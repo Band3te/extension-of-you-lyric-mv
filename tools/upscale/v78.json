@@ -1,0 +1,28 @@
+{
+  "method": "hybrid",
+  "model": "ajn_mid50",
+  "params": {
+    "t0": 0.015,
+    "t1": 0.048,
+    "pre_sigma": 0.6,
+    "dil": 2,
+    "soft": 1.2,
+    "strength": 1.0,
+    "clamp_r": 1,
+    "clamp_eps": 0.012,
+    "ar_base": 0.0,
+    "flat_ai": 0.0,
+    "t_stab": 0.0,
+    "t_m0": 0.004,
+    "t_m1": 0.018,
+    "tile": null
+  },
+  "enc": {
+    "cq": 16,
+    "maxrate": "160M",
+    "bufsize": "320M",
+    "bv": "90M"
+  },
+  "frames": 18000,
+  "chunk": 600
+}

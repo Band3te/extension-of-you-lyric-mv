@@ -2,6 +2,8 @@
 
 | 文件 | 内容 | English guide |
 | --- | --- | --- |
+| [V7.8](v78/NOTES.md) | 修订、4K 后期、双语片尾 | Final cut and finishing notes |
+| [H04B](v78/H04B.md) | 双叶回片的首尾参考和中文动效稿 | Two-leaf transition and timing |
 | [PROMPT_v7.md](v7/PROMPT_v7.md) | 48 份留存稿，按 OP、A–I 与角色试验编排 | Original shot briefs, including multi-shot English art prompts |
 | [PROMPT_v7_fix.md](v7/PROMPT_v7_fix.md) | 8 份修改稿，另附 T01–T03 派发表 | Replacement shots and continuity repairs |
 | [PROGRESS.md](v7/PROGRESS.md) | 选片、失败原因、合成和验收 | Curated production history, including discarded attempts |
@@ -20,4 +22,6 @@
 | --- | --- | --- | --- |
 | 红线 | [A](../assets/shots/豆包-A.jpg) | [B](../assets/shots/豆包-B.jpg) | 只给首帧，B 留作剪辑参考 |
 | 肩轴 | [A](../assets/shots/King-A.jpg) | [B](../assets/shots/King-B.jpg) | 首尾帧控制 |
-| 银杏 | [C](../assets/shots/豆包-C.jpg) | [D](../assets/shots/豆包-D.jpg) | 现有素材匹配剪辑，未追加生成 |
+| 银杏 | [C](../assets/shots/豆包-C.jpg) | [D](../assets/shots/豆包-D.jpg) | 早期使用现有素材匹配剪辑，V7.6 在这里加入[双叶回片](v78/H04B.md) |
+
+[成片 · Film](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [技术说明 / Tools](../tools/README.md) · [使用范围 / Rights](../CREDITS.md)

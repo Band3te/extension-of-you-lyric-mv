@@ -1,0 +1,26 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: S,Georgia,62,&H00E9F7FF,&H0,&H00111A26,&H80000000,0,0,0,0,100,100,0,0,1,2.1,0.6,2,0,0,0,1
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.82,0:00:06.78,S,,0,0,0,,{\an5\pos(960,163)\bord0\shad0\fnGeorgia\fs50\fsp9\c&HCFE7F7&\fad(820,1050)}EXTENSION OF YOU
+Dialogue: 0,0:00:00.92,0:00:06.78,S,,0,0,0,,{\an5\pos(960,235)\bord0\shad0\fnArial\fs30\fsp6\c&H9DB5C5&\fad(820,1050)}PRODUCTION RECORD
+Dialogue: 0,0:00:01.00,0:00:06.78,S,,0,0,0,,{\an5\pos(960,392)\bord0\shad0\fnGeorgia\fs76\fsp4\c&HCFE7F7&\fad(820,1050)}1 HUMAN   ×   4 AI
+Dialogue: 0,0:00:01.19,0:00:06.78,S,,0,0,0,,{\an5\pos(534,651)\bord0\shad0\fnArial\fs27\fsp3\c&H9DB5C5&\fad(820,1050)}PRODUCTION HOURS
+Dialogue: 0,0:00:01.19,0:00:06.78,S,,0,0,0,,{\an5\pos(960,651)\bord0\shad0\fnArial\fs27\fsp3\c&H9DB5C5&\fad(820,1050)}TOKENS  ·  INCL. CACHE
+Dialogue: 0,0:00:01.13,0:00:06.78,S,,0,0,0,,{\an5\pos(1386,565)\bord0\shad0\fnGeorgia\fs89\fsp1\c&H4044E4&\fad(820,1050)}17,509
+Dialogue: 0,0:00:01.19,0:00:06.78,S,,0,0,0,,{\an5\pos(1386,651)\bord0\shad0\fnArial\fs27\fsp3\c&H9DB5C5&\fad(820,1050)}MV FRAMES
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(744,577)\bord0\shad0\fnArial\fs30\fsp0\c&H9DB5C5&\fad(820,1050)\p1}m 0 0 l 1 0 1 118 0 118
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(1176,577)\bord0\shad0\fnArial\fs30\fsp0\c&H9DB5C5&\fad(820,1050)\p1}m 0 0 l 1 0 1 118 0 118
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(960,780)\bord0\shad0\fnArial\fs30\fsp0\c&H4044E4&\fad(820,1050)\p1}m 0 6 b 170 -20 270 32 464 6 b 660 -20 760 32 928 6 l 928 8 b 760 34 660 -18 464 8 b 270 34 170 -18 0 8
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(960,773)\bord0\shad0\fnArial\fs30\fsp0\c&H4044E4&\fad(820,1050)\p1}m 0 37 b 0 -12 74 -12 74 37 b 74 86 0 86 0 37
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(949,756)\bord0\shad0\fnArial\fs30\fsp0\c&HCFE7F7&\fad(820,1050)\p1}m 0 12 b 0 -4 24 -4 24 12 b 24 28 0 28 0 12
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(949,754)\bord0\shad0\fnArial\fs30\fsp0\c&H4044E4&\fad(820,1050)\p1}m 0 7 b 0 -2 14 -2 14 7 b 14 16 0 16 0 7
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(971,756)\bord0\shad0\fnArial\fs30\fsp0\c&HCFE7F7&\fad(820,1050)\p1}m 0 12 b 0 -4 24 -4 24 12 b 24 28 0 28 0 12
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(971,754)\bord0\shad0\fnArial\fs30\fsp0\c&H4044E4&\fad(820,1050)\p1}m 0 7 b 0 -2 14 -2 14 7 b 14 16 0 16 0 7
+Dialogue: 0,0:00:01.22,0:00:06.78,S,,0,0,0,,{\an5\pos(963,773)\bord0\shad0\fnArial\fs30\fsp0\c&HCFE7F7&\fad(820,1050)\p1}m 0 0 l 5 0 5 13 11 13 11 18 5 18 5 27 0 27
+Dialogue: 0,0:00:03.15,0:00:07.99,S,,0,0,0,,{\an5\pos(960,899)\bord0\shad0\fnGeorgia\fs54\fsp9\c&H4044E4&\fad(820,675)}STILL SINGING.

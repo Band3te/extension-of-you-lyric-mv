@@ -1,20 +1,69 @@
 <!doctype html>
-<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Extension of You · Mili</title>
-<style>
-body{margin:0 auto;padding:3vw;max-width:1060px;background:#160f0d;color:#f4e2ca;font:16px/1.6 Georgia,serif}
-h1{letter-spacing:.12em;margin:0;font-weight:400;font-size:clamp(21px,4vw,44px)}
-small,a{color:#e5ac90}header,nav,section{display:flex;align-items:center;flex-wrap:wrap;gap:12px;justify-content:space-between}
-figure{margin:1em 0;position:relative;background:black}video{display:block;width:100%}
-output{position:absolute;bottom:9%;width:100%;font-size:clamp(14px,2vw,26px);text-shadow:1px 1px 3px black;pointer-events:none;text-align:center}
-button,label{background:#2b201b;padding:6px 10px;border:1px solid #674938;color:inherit;font:inherit;cursor:pointer}
-button:hover,label:hover{border-color:#e83942}nav{margin-top:1em;justify-content:flex-start}
-</style>
-<header><h1>EXTENSION OF YOU</h1><small>MILI　/　FAN MV　·　07</small></header>
-<small>高对比画面与快速切换 · High contrast &amp; fast cuts · 02:29–02:59</small>
-<figure><video id="film" controls playsinline preload="metadata" poster="docs/images/cover.jpg" src="assets/visual.mp4"></video><output id="line"></output></figure>
-<section><label>＋ 音频 / Audio <input hidden type="file" id="track" accept="audio/*"></label>
-<label>＋ 歌词 / LRC <input hidden type="file" id="words" accept=".lrc"></label>
-<a href="src/heartbeat.html">心跳动画 / Heartbeat ↗</a></section>
-<nav id="nav"></nav><p id="status">静音画面 · 选择本地文件即可配乐，文件仅在本机读取。</p>
-<script src="src/player.js"></script></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>Extension of You · Mili · V7.8</title>
+    <link rel="stylesheet" href="src/player.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Extension <i>of You</i></h1>
+      <div class="edition">
+        MILI &nbsp; / &nbsp; FAN MV &nbsp; · &nbsp; V7.8
+      </div>
+      <a
+        class="watch"
+        href="https://www.bilibili.com/video/BV1yr2sz5Ebv/"
+        target="_blank"
+        rel="noreferrer"
+        >观看成片 / Bilibili ↗</a
+      >
+    </header>
+    <p class="warning">
+      02:29–02:59　高对比画面与快速切换 · High contrast &amp; fast cuts
+    </p>
+    <main>
+      <figure>
+        <video
+          id="film"
+          controls
+          playsinline
+          preload="metadata"
+          poster="docs/images/cover.jpg"
+          src="assets/visual.mp4"
+          aria-label="Silent film · 静音画面"
+        ></video>
+        <output id="line"></output>
+      </figure>
+      <section aria-label="Local media">
+        <label
+          >＋ 本地音频 / Audio<input type="file" id="track" accept="audio/*"
+        /></label>
+        <label
+          >＋ 歌词 / LRC<input type="file" id="words" accept=".lrc"
+        /></label>
+        <button type="button" id="clear" disabled>清除 / Clear</button>
+        <small>720p · 30 fps · 05:00</small>
+      </section>
+      <p id="status" role="status">
+        静音预览，所选文件仅在本机读取。 · Silent preview. Selected files stay
+        on your device.
+      </p>
+      <h2>分镜 <i>Chapters</i></h2>
+      <nav id="nav" aria-label="Chapters"></nav>
+    </main>
+    <footer>
+      <a href="src/winding.html">上弦 / Winding study ↗</a>
+      <a href="src/heartbeat.html">心跳 / Heartbeat study ↗</a>
+      <a
+        href="https://github.com/Band3te/extension-of-you-lyric-mv/tree/v7.8/docs"
+        rel="noreferrer"
+        target="_blank"
+        >制作档案 / Making of ↗</a
+      >
+    </footer>
+    <script src="src/player.js"></script>
+  </body>
+</html>
