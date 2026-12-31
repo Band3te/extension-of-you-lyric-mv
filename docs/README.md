@@ -24,4 +24,4 @@
 | 肩轴 | [A](../assets/shots/King-A.jpg) | [B](../assets/shots/King-B.jpg) | 首尾帧控制 |
 | 银杏 | [C](../assets/shots/豆包-C.jpg) | [D](../assets/shots/豆包-D.jpg) | 早期使用现有素材匹配剪辑，V7.6 在这里加入[双叶回片](v78/H04B.md) |
 
-[成片 · Film](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [技术说明 / Tools](../tools/README.md) · [使用范围 / Rights](../CREDITS.md)
+观看成片 / Watch the MV　[Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc) · [技术说明 / Tools](../tools/README.md) · [使用范围 / Rights](../CREDITS.md)

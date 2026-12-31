@@ -1,6 +1,6 @@
 # 从指尖到片尾 · The last eight revisions
 
-[成片](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [镜头索引](../../STORYBOARD.md) · [早期记录](../v7/PROGRESS.md) · [代码入口](../../tools/README.md)
+观看成片 / Watch the MV　[Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc) · [镜头索引](../../STORYBOARD.md) · [早期记录](../v7/PROGRESS.md) · [代码入口](../../tools/README.md)
 
 ## 02:12 · 谁牵着谁？
 

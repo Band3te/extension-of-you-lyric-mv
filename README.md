@@ -1,6 +1,6 @@
 # Extension of You · V7.8
 
-**[在哔哩哔哩观看成片 · Watch the MV](https://www.bilibili.com/video/BV1yr2sz5Ebv/)　/　[下载公开工程 · ZIP](https://github.com/Band3te/extension-of-you-lyric-mv/archive/refs/tags/v7.8.zip)　/　[English](#english)**
+**观看成片 / Watch the MV　[哔哩哔哩](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc)　/　[下载公开工程 · ZIP](https://github.com/Band3te/extension-of-you-lyric-mv/archive/refs/tags/v7.8.zip)　/　[English](#english)**
 
 [![Mili · Extension of You. 红线从机械人偶的指尖落向一只摊开的白手套。](docs/images/cover.jpg)](https://www.bilibili.com/video/BV1yr2sz5Ebv/)
 
@@ -40,7 +40,7 @@ Mili《Extension of You》非官方同人动画 MV。角色、场景与部分动
 
 A wind-up doll learns to keep time by watching a white-gloved hand. Watch the left side of the frame at **00:34** and again at **04:28**.
 
-This unofficial fan animation uses Mili’s original recording in the [finished film on Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/). AI-generated imagery and character animation are combined with code-driven motion, shot selection and editing. [Credits and rights](CREDITS.md).
+Watch the full MV on [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc) or [Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/). This unofficial fan animation features Mili’s original recording. AI-generated imagery and character animation are combined with code-driven motion, shot selection and editing. [Credits and rights](CREDITS.md).
 
 **Watch locally.** Extract the [V7.8 ZIP](https://github.com/Band3te/extension-of-you-lyric-mv/archive/refs/tags/v7.8.zip) and open `index.html`. The included five-minute 720p30 preview is silent. Black mattes hide the embedded lyric areas, including a brief full-screen card near 02:40. Optionally select your own audio and a timed UTF-8 LRC. Those files stay on your device. See [local export](export/README.md).
 

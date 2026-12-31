@@ -31,4 +31,4 @@
 时间按成片近似入点标记。部分链接展示的是制作参考图或未采用的构图。
 Times are approximate. Some links show working references or earlier compositions.
 
-[观看成片](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [提示词](docs/README.md) · [程序动画](tools/README.md)
+观看成片 / Watch the MV　[Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc) · [提示词](docs/README.md) · [程序动画](tools/README.md)

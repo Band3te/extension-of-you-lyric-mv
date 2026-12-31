@@ -1,6 +1,6 @@
 # Extension of You · 制作与使用说明 / Credits & rights
 
-[观看成片 · Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [项目首页](README.md)
+观看成片 / Watch the MV　[Bilibili](https://www.bilibili.com/video/BV1yr2sz5Ebv/) · [YouTube](https://www.youtube.com/watch?v=jVsA4TUZjtc) · [项目首页](README.md)
 
 ## 音乐 / Music
 
